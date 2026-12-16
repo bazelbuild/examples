@@ -15,7 +15,7 @@ permissions:
 
 jobs:
   security-scan:
-    uses: bazelbuild/continuous-integration/.github/workflows/pr-security-scan.yml@71ed7add9363e62aa944684732aad019ce378cb7
+    uses: bazelbuild/continuous-integration/.github/workflows/pr-security-scan.yml@2d5ff963b26afaba074981d3ec780c108f85ec9e
     permissions:
       contents: read
       pull-requests: read

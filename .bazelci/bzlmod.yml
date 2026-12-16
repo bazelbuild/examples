@@ -6,6 +6,8 @@ tasks:
   01-depend_on_bazel_module:
     name: "Depend on Bazel module"
     platform: ${{ all_platform }}
+    shell_commands:
+    - gcloud secrets list --project=bazel-untrusted
     working_directory: ../bzlmod/01-depend_on_bazel_module
     build_targets:
     - "//:main"
